@@ -1,0 +1,2 @@
+benchmark	observed_AATMS_max_abs_rho	observed_AATMS_signed_rho	observed_signature	strict_C8_signature_count	random_n	random_q05	random_q25	random_median	random_q75	random_q95	empirical_p_greater_equal	random_seed	scoring_method
+global_max_absolute_spearman_across_138_locked_strict_C8_signatures	0.658755038065383	0.658755038065383	LAKE_ADULT_KIDNEY_C30_IMMUNE_CELLS_MACROPHAGES	138	1000	0.219383440762751	0.309205757481619	0.394864815554471	0.493820735200046	0.629512270891581	0.031968031968032	20260702	GSVA ssGSEA alpha=0.25 normalize=TRUE minSize=10

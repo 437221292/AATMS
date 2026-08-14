@@ -1,0 +1,13 @@
+dataset_id	matrix_index	analysis_scope	primary_rule_confidence	source_script	n_samples	n_primary_explicit	n_primary_not_explicit	n_recurrent	immune_signatures_tested	positive_FDR_lt_0_05	negative_FDR_lt_0_05	top_signature	top_signature_rho	top_signature_FDR_BH
+GSE120736	1	all_tumor	high	scripts/07b_geo_manual_scope_29gene.R	145	118	0	27	68	65	0	DESCARTES_FETAL_SPLEEN_MYELOID_CELLS	0.675240119666194	5.71625946590037e-19
+GSE120736	1	primary_only	high	scripts/07b_geo_manual_scope_29gene.R	118	118	0	0	68	65	0	DESCARTES_MAIN_FETAL_MICROGLIA	0.715059948360048	6.41791256412239e-18
+GSE13507	1	all_tumor	high	scripts/07b_geo_manual_scope_29gene.R	188	165	0	23	68	65	1	HU_FETAL_RETINA_MICROGLIA	0.771043169040666	1.3092844294423e-36
+GSE13507	1	primary_only	high	scripts/07b_geo_manual_scope_29gene.R	165	165	0	0	68	65	0	ZHONG_PFC_MAJOR_TYPES_MICROGLIA	0.769099457697753	1.12421475498567e-31
+GSE31684	1	all_tumor	moderate	scripts/07b_geo_manual_scope_29gene.R	93	0	93	0	68	64	1	BUSSLINGER_ESOPHAGEAL_DENDRITIC_CELLS	0.636388051684521	4.8334901824258e-10
+GSE31684	1	primary_only	moderate	scripts/07b_geo_manual_scope_29gene.R	93	0	93	0	68	64	1	BUSSLINGER_ESOPHAGEAL_DENDRITIC_CELLS	0.636388051684521	4.8334901824258e-10
+GSE32894	1	all_tumor	moderate	scripts/07b_geo_manual_scope_29gene.R	308	0	308	0	68	66	0	TRAVAGLINI_LUNG_PLASMACYTOID_DENDRITIC_CELL	0.582018689700294	1.73765025382525e-27
+GSE32894	1	primary_only	moderate	scripts/07b_geo_manual_scope_29gene.R	308	0	308	0	68	66	0	TRAVAGLINI_LUNG_PLASMACYTOID_DENDRITIC_CELL	0.582018689700294	1.73765025382525e-27
+GSE48075	1	all_tumor	moderate	scripts/07b_geo_manual_scope_29gene.R	142	0	142	0	68	65	1	ZHONG_PFC_MAJOR_TYPES_MICROGLIA	0.718917582267897	4.86774175927909e-22
+GSE48075	1	primary_only	moderate	scripts/07b_geo_manual_scope_29gene.R	142	0	142	0	68	65	1	ZHONG_PFC_MAJOR_TYPES_MICROGLIA	0.718917582267897	4.86774175927909e-22
+GSE83586	1	all_tumor	moderate	scripts/07b_geo_manual_scope_29gene.R	307	0	307	0	68	62	1	TRAVAGLINI_LUNG_PLASMACYTOID_DENDRITIC_CELL	0.635489789638094	2.68407518608246e-34
+GSE83586	1	primary_only	moderate	scripts/07b_geo_manual_scope_29gene.R	307	0	307	0	68	62	1	TRAVAGLINI_LUNG_PLASMACYTOID_DENDRITIC_CELL	0.635489789638094	2.68407518608246e-34

@@ -1,0 +1,13 @@
+dataset_id	matrix_index	analysis_scope	n_samples	n_primary_explicit	n_primary_not_explicit	n_recurrent	primary_rule_confidence	source_script
+GSE120736	1	all_tumor	145	118	0	27	high	scripts/07b_geo_manual_scope_29gene.R
+GSE120736	1	primary_only	118	118	0	0	high	scripts/07b_geo_manual_scope_29gene.R
+GSE13507	1	all_tumor	188	165	0	23	high	scripts/07b_geo_manual_scope_29gene.R
+GSE13507	1	primary_only	165	165	0	0	high	scripts/07b_geo_manual_scope_29gene.R
+GSE31684	1	all_tumor	93	0	93	0	moderate	scripts/07b_geo_manual_scope_29gene.R
+GSE31684	1	primary_only	93	0	93	0	moderate	scripts/07b_geo_manual_scope_29gene.R
+GSE32894	1	all_tumor	308	0	308	0	moderate	scripts/07b_geo_manual_scope_29gene.R
+GSE32894	1	primary_only	308	0	308	0	moderate	scripts/07b_geo_manual_scope_29gene.R
+GSE48075	1	all_tumor	142	0	142	0	moderate	scripts/07b_geo_manual_scope_29gene.R
+GSE48075	1	primary_only	142	0	142	0	moderate	scripts/07b_geo_manual_scope_29gene.R
+GSE83586	1	all_tumor	307	0	307	0	moderate	scripts/07b_geo_manual_scope_29gene.R
+GSE83586	1	primary_only	307	0	307	0	moderate	scripts/07b_geo_manual_scope_29gene.R

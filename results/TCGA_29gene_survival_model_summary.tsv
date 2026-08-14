@@ -1,0 +1,7 @@
+analysis_date	model_id	analysis_role	exposure	formula	n	events	complete_case_rows	ties_method	warning_count
+20260811	primary_univ_AATMS_ssGSEA_per_1SD	primary	AATMS_ssGSEA_sd	Surv(OS_time_days, OS_status) ~ AATMS_ssGSEA_sd	402	177	402	efron	0
+20260811	primary_multivariable_AATMS_ssGSEA_per_1SD_age_gender_stage0I_merged	primary	AATMS_ssGSEA_sd	Surv(OS_time_days, OS_status) ~ AATMS_ssGSEA_sd + age_at_index_decade + gender + ajcc_pathologic_stage_0I_merged	400	176	400	efron	0
+20260811	supplementary_univ_AATMS_ssGSEA_raw	supplementary	AATMS_ssGSEA_raw	Surv(OS_time_days, OS_status) ~ AATMS_ssGSEA	402	177	402	efron	0
+20260811	supplementary_multivariable_AATMS_ssGSEA_raw_age_gender_stage0I_merged	supplementary	AATMS_ssGSEA_raw	Surv(OS_time_days, OS_status) ~ AATMS_ssGSEA + age_at_index_decade + gender + ajcc_pathologic_stage_0I_merged	400	176	400	efron	0
+20260811	sensitivity_univ_AATMS_mean_zscore_per_1SD	sensitivity	AATMS_mean_zscore_sd	Surv(OS_time_days, OS_status) ~ AATMS_mean_zscore_sd	402	177	402	efron	0
+20260811	sensitivity_multivariable_AATMS_mean_zscore_per_1SD_age_gender_stage0I_merged	sensitivity	AATMS_mean_zscore_sd	Surv(OS_time_days, OS_status) ~ AATMS_mean_zscore_sd + age_at_index_decade + gender + ajcc_pathologic_stage_0I_merged	400	176	400	efron	0

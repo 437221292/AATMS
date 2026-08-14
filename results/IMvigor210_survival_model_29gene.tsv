@@ -1,0 +1,2 @@
+dataset_id	endpoint	model	covariates	missing_data	n	events	HR_per_1SD	CI_lower95	CI_upper95	p_value_two_sided_Wald	HR_direction
+IMvigor210_cBioPortal_cached	overall_survival	coxph(Surv(OS_MONTHS_numeric,OS_event) ~ AATMS_per_1SD; ties=efron)	none; univariable model	complete-case exclusion; no imputation	347	231	1.02699578456546	0.897190425610416	1.17558136088849	0.69921749187498	HR>1 means higher AATMS is associated with higher death hazard

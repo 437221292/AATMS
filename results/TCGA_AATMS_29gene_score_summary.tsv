@@ -1,0 +1,16 @@
+metric	value
+samples_scored	406
+unique_cases	406
+primary_gene_count	29
+missing_genes	0
+ssgsea_method	GSVA::ssgseaParam + GSVA::gsva
+ssgsea_alpha	0.25
+ssgsea_normalize	TRUE
+ssgsea_min_size	1
+sensitivity_score	mean gene-wise z-score
+AATMS_ssGSEA_min	0.176113495206737
+AATMS_ssGSEA_median	0.672574955152767
+AATMS_ssGSEA_max	1.17611349520674
+AATMS_mean_zscore_min	-0.804837031288111
+AATMS_mean_zscore_median	0.0129874482401682
+AATMS_mean_zscore_max	0.977612225792465

@@ -1,0 +1,3 @@
+sensitivity_name	removed_gene_count	removed_genes	remaining_gene_count	scoring_method	comparison_to_primary	n	rho	p_value
+excluding_immune_C8_overlap_genes	16	TNF;CAT;FOS;APP;DNMT1;MAPT;APOE;GNB1;SERPINA1;CACNA1C;FMR1;GLO1;RAI1;MDK;HTR7;EOMES	13	mean z-score	Spearman correlation with primary 29-gene ssGSEA	406	0.520426292840086	1.47596572345158e-29
+excluding_macrophage_marker_like_genes	1	TNF	28	mean z-score	Spearman correlation with primary 29-gene ssGSEA	406	0.813682917131193	3.22045264733743e-97

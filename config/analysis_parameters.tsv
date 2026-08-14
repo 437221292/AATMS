@@ -1,0 +1,26 @@
+parameter	value
+AATMS_panel_size	29
+TCGA_expression_input	TMM-normalized log2-CPM
+TCGA_primary_score	ssGSEA
+TCGA_ssGSEA_alpha	0.25
+TCGA_ssGSEA_normalize	TRUE
+TCGA_ssGSEA_minSize	1
+GEO_ssGSEA_minSize	5
+random_benchmark_internal_ssGSEA_minSize	10
+random_gene_set_count	1000
+random_seed	20260702
+random_gene_set_size	29
+random_matching_variable	TCGA mean-expression decile
+C8_signature_count	138
+MSigDB_release	2026.1.Hs
+multiple_testing	Benjamini-Hochberg FDR
+TCGA_survival_model	Cox proportional hazards regression with Efron ties
+TCGA_adjustment	age; sex; AJCC stage with Stage 0/I combined
+IMvigor210_expression_transform	log2(TPM+1)
+IMvigor210_gene_standardization	per gene across 347 expression-profiled samples
+IMvigor210_score	mean of 29 gene-wise z scores; standardized across 347 samples
+IMvigor210_response_event	CR or PR = 1; SD or PD = 0
+IMvigor210_response_model	univariable binomial logistic regression
+IMvigor210_survival_model	univariable Cox proportional hazards regression
+single_cell_scope	descriptive AddModuleScore and UCell summaries using fixed annotations
+

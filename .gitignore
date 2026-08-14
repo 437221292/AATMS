@@ -1,0 +1,56 @@
+# External or sample-level inputs
+external_inputs/
+data_raw/
+data_processed/
+data_derived/
+*.RData
+*.rds
+*.rda
+*.h5
+*.h5ad
+*.loom
+
+# Local execution products
+logs/
+audit/
+figures/
+figure_source_data/
+tmp/
+temp/
+cache/
+renv/library/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Manuscripts, submission files, and office metadata
+manuscript/
+submission/
+review_package/
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+~$*
+
+# Sample-level exports
+*sample*score*
+*patient*score*
+*cell_metadata*
+*sample_category_assignments*
+*clinical_level*
+results/TCGA_AATMS_29gene_scores.tsv
+results/IMvigor210_AATMS_scores_29gene.tsv
+results/GSE222315_sample_celltype_AATMS29.tsv
+results/external_AATMS_scores_manual_categories_29gene.tsv
+results/external_GEO_sample_category_assignments_29gene.tsv
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp

@@ -1,0 +1,11 @@
+metric	value
+primary_gene_count	29
+score_methods_compared	4
+LOO_runs	29
+bootstrap_runs	500
+bootstrap_seed	20260627
+LOO_min_rho	0.785781661643731
+bootstrap_median_rho	0.692445692445693
+bootstrap_q05_rho	0.535395090567504
+genes_overlapping_any_strict_C8	TNF;CAT;FOS;APP;DNMT1;MAPT;APOE;GNB1;SERPINA1;CACNA1C;FMR1;GLO1;RAI1;MDK;HTR7;EOMES
+macrophage_marker_like_overlap	TNF
